@@ -2,8 +2,7 @@
 
 ### Systems & AI Infrastructure Engineer | Coimbatore, India
 
-Upstream contributor to **LiveKit Agents**, **BasedHardware Omi** (PR #22220 merged by founder Nik Shevchenko), and **Mixxx DJ** (PR #17467). Creator of **Cadence**, an ultra low latency audio failover proxy benchmarked at 648k frames per second. Passed the Soup AI systems evaluation with a 25.72 percent held out perplexity reduction.
-
+Upstream contributor to **LiveKit Agents**, **BasedHardware Omi** (PR #22220 merged by founder Nik Shevchenko), and **Mixxx DJ** (PR #17467). Creator of **Cadence**, an ultra low latency audio failover proxy benchmarked at 648k frames per second. 
 [LinkedIn](https://linkedin.com/in/balavignesh-vt) • [Email](mailto:speedyzyzz@gmail.com) • [Website](https://balavignesh.dev) • [![Status](https://img.shields.io/badge/Status-Open%20to%20Opportunities-success)]()
 
 ---
