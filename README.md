@@ -1,31 +1,44 @@
-# Balavignesh
+<div align="center">
+  <img src="./assets/banner.jpg" width="100%" alt="Cosmic banner" />
+</div>
 
-**Systems & AI Infrastructure Engineer** · Coimbatore, India
+<br/>
 
-Building low-latency voice infrastructure, PyTorch training pipelines, and upstream open-source runtimes.
+<div align="center">
+  <a href="https://balavignesh.dev">
+    <img src="https://img.shields.io/badge/BALAVIGNESH.DEV-111111?style=for-the-badge&logo=vercel&logoColor=white" alt="Website" />
+  </a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/balavigneshvt/">
+    <img src="https://img.shields.io/badge/LINKEDIN-111111?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
+  <a href="mailto:speedyzyzz@gmail.com">
+    <img src="https://img.shields.io/badge/GMAIL-111111?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/Speedyzyzz/cadence">
+    <img src="https://img.shields.io/badge/CADENCE-111111?style=for-the-badge&logo=rust&logoColor=white" alt="Cadence" />
+  </a>
+</div>
 
-[LinkedIn](https://www.linkedin.com/in/balavigneshvt/) · [Website](https://balavignesh.dev) · [Email](mailto:speedyzyzz@gmail.com)
+<br/>
 
----
+> ### Hey there! I'm Balavignesh 👋
 
-### Selected Work
+<table>
+  <tr>
+    <td width="65%" valign="top">
+      <p><b>Systems &amp; AI Infrastructure Engineer (Coimbatore, India)</b></p>
+      <p>I build deterministic, low-latency infrastructure for real-time voice AI and post-training LLM pipelines — focused on Rust, C++, PyTorch, and WebRTC internals.</p>
+      <p>Creator of <b>Cadence</b> (648k fps audio failover proxy) and upstream contributor to <b>LiveKit Agents</b> (1.8 GB memory leak fix), <b>BasedHardware Omi</b>, and <b>Mixxx DJ</b>.</p>
+    </td>
+    <td width="35%" align="center" valign="middle">
+      <img src="./assets/mew.jpg" width="100%" alt="Pixel Mew" />
+    </td>
+  </tr>
+</table>
 
-* **[Cadence](https://github.com/Speedyzyzz/cadence)** · Rust voice failover proxy (`5.84 ms` splice, `648k fps`, `0` dropped frames)
-* **[LiveKit Agents](https://github.com/livekit/agents)** · Fixed `1.8 GB` memory leak ([PR #2710](https://github.com/livekit/agents/pull/2710)) & runtime crash guard ([PR #7976](https://github.com/livekit/agents/pull/7976))
-* **[BasedHardware Omi](https://github.com/BasedHardware/omi)** · Firestore batch & vector hydration hardening ([PR #22220](https://github.com/BasedHardware/omi/pull/22220))
-* **[Mixxx DJ](https://github.com/mixxxdj/mixxx)** · Ring buffer bounds fix in EchoEffect DSP ([PR #17467](https://github.com/mixxxdj/mixxx/pull/17467))
-* **[Soup Eval](https://github.com/Speedyzyzz/soup-takehome)** · `Qwen2.5-1.5B` post-training & 4-bit verification suite (`25.72%` PPL drop)
-
----
-
-### Stack
-
-`Rust` · `C++` · `Python` · `PyTorch` · `TypeScript` · `WebRTC` · `Tokio` · `SIMD` · `Docker`
-
-```mermaid
-flowchart LR
-    A["Primary TTS"] --> B{"Stall Detector<br/>5.84 ms"}
-    B -- "Healthy" --> C["SIMD Ring Buffer"]
-    B -- "Stall" --> D["Standby TTS"] --> C
-    C --> E["WebRTC Stream"]
-```
+<div align="center">
+  <img src="./assets/footer.jpg" width="100%" alt="Cosmic footer" />
+</div>
