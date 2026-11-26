@@ -27,6 +27,29 @@ Outside college lectures, I spend my time hunting memory leaks in production Web
 
 ---
 
+### Core Stack
+
+| Layer | Technologies |
+| :--- | :--- |
+| **Systems & Real-Time Media** | Rust, C++, Tokio, SIMD, WebRTC, Ring Buffers, Audio DSP |
+| **AI & Post-Training Infra** | PyTorch, LoRA / PEFT, LiveKit Agents, Quantization (4-bit), SVD Verification |
+| **Product & Tooling** | TypeScript, Next.js, Playwright, FastAPI, Docker |
+
+---
+
+### Architecture Spotlight: Cadence (648k fps Voice Failover)
+
+```mermaid
+flowchart LR
+    A["Primary TTS Stream"] --> B{"Stall Detector<br/>(5.84 ms budget)"}
+    B -- "Healthy" --> C["SIMD Ring Buffer<br/>(3.39 us splice)"]
+    B -- "Timeout / Jitter" --> D["Warm Standby TTS"]
+    D --> C
+    C --> E["Zero-Drop WebRTC Output"]
+```
+
+---
+
 ### Writing & Deep Dives
 
 • **[WeightGuard: Mathematical Verification for LoRA Adapters](https://github.com/Speedyzyzz/soup-takehome)**: How matrix Frobenius norms and SVD spectral energy detect silent adapter detachment before production deployment.  
