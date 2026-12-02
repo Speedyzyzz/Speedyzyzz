@@ -31,7 +31,7 @@
     <td width="65%" valign="top">
       <p><b>Systems &amp; AI Infrastructure Engineer (Coimbatore, India)</b></p>
       <p>I build deterministic, low-latency infrastructure for real-time voice AI and post-training LLM pipelines — focused on Rust, C++, PyTorch, and WebRTC internals.</p>
-      <p>Creator of <b>Cadence</b> (648k fps audio failover proxy) and upstream contributor to <b>LiveKit Agents</b> (1.8 GB memory leak fix), <b>BasedHardware Omi</b>, and <b>Mixxx DJ</b>.</p>
+      <p>Creator of <b>Cadence</b> (648k fps audio failover proxy) and upstream contributor with merged patches in <b>webrtc-rs/webrtc</b> (#956, async Rust ICE-TCP) and <b>Soup</b> (#3525, PyTorch autodistill), plus active PRs in <b>LiveKit Agents</b>, <b>WasmEdge</b>, <b>BasedHardware Omi</b>, and <b>Mixxx DJ</b>. Ranked <b>#1</b> on the Soup R&amp;D RL Challenge (72.0 TPS).</p>
     </td>
     <td width="35%" align="center" valign="middle">
       <img src="./assets/mew.jpg" width="100%" alt="Pixel Mew" />
