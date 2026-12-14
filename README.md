@@ -25,12 +25,12 @@
 
 <table>
   <tr>
-    <td width="65%" valign="top">
+    <td width="65%" valign="middle">
       <p><b>Systems &amp; AI Infrastructure Engineer (Coimbatore, India)</b></p>
       <p>I build deterministic, low-latency systems for real-time voice AI and LLM post-training in Rust, C++, PyTorch, and WebRTC, and contribute to open-source real-time media and ML infrastructure.</p>
     </td>
     <td width="35%" align="center" valign="middle">
-      <img src="./assets/mew.jpg" width="100%" alt="Pixel Mew" />
+      <img src="./assets/mew.jpg" width="165" alt="Pixel Mew" />
     </td>
   </tr>
 </table>
